@@ -1,0 +1,19 @@
+model,test set,version,F1,miss %,false alarm %,real templates blocked
+NB,uci,clean,0.894,14.3,0.8,
+NB,uci,seen noise,0.88,14.3,1.2,
+NB,uci,unseen noise,0.903,12.0,0.9,
+NB,super,clean,0.569,59.7,1.0,
+NB,super,seen noise,0.565,59.8,1.5,
+NB,super,unseen noise,0.56,60.3,1.6,
+NB,clove,clean,0.555,27.8,38.9,5/17
+NB,clove,seen noise,0.563,29.4,35.6,5/17
+NB,clove,unseen noise,0.563,29.1,35.9,5/17
+LR,uci,clean,0.908,6.8,1.7,
+LR,uci,seen noise,0.901,7.5,1.8,
+LR,uci,unseen noise,0.882,9.8,2.0,
+LR,super,clean,0.654,50.6,1.3,
+LR,super,seen noise,0.593,57.0,1.4,
+LR,super,unseen noise,0.602,56.0,1.5,
+LR,clove,clean,0.689,27.8,16.6,2/17
+LR,clove,seen noise,0.634,37.0,15.9,2/17
+LR,clove,unseen noise,0.642,34.6,16.9,3/17

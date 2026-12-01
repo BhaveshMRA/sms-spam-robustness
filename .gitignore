@@ -1,0 +1,12 @@
+# Data: re-download, never redistribute (Super SMS has no licence)
+super_sms_dataset.csv
+splits/
+e5_scores/
+e5_dry/
+# Trained models (255 MB each); retrain with bert.py
+distilbert_*/
+# Local noise
+*.log
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/

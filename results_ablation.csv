@@ -1,0 +1,22 @@
+classifier,step,kept,select F1,Super F1,Super noisy F1,UCI F1,Clove F1,Clove false alarm %,Clove real templates blocked,cut,secs
+LR,A0 word TF-IDF,start,0.64,0.673,0.608,0.943,0.538,19.313,2,0.009,
+LR,A1 + masking,yes,0.695,0.721,0.669,0.98,0.766,19.385,2,-0.241,0.6
+LR,A2 + money_masking,no,0.692,0.712,0.673,0.987,0.499,63.58,5,-0.281,0.6
+LR,A3 + normaliser,yes,0.716,0.73,0.703,0.98,0.766,19.385,2,-0.245,0.8
+LR,A4 + char_ngrams,yes,0.783,0.792,0.773,0.98,0.733,23.038,2,-0.606,2.3
+LR,A5 + structural,no,0.645,0.643,0.646,0.98,0.766,19.313,2,0.134,2.5
+LR,A6 + noisy_training,no,0.774,0.786,0.762,0.987,0.72,24.629,2,-0.673,2.8
+Linear SVM,A0 word TF-IDF,start,0.66,0.689,0.631,0.974,0.525,21.157,2,-0.121,
+Linear SVM,A1 + masking,yes,0.695,0.717,0.673,0.987,0.72,24.557,2,-0.229,0.4
+Linear SVM,A2 + money_masking,no,0.702,0.718,0.685,0.987,0.429,83.291,6,-0.251,0.5
+Linear SVM,A3 + normaliser,yes,0.718,0.729,0.708,0.987,0.72,24.593,2,-0.227,0.7
+Linear SVM,A4 + char_ngrams,no,0.788,0.796,0.78,0.98,0.609,40.579,3,-0.347,2.5
+Linear SVM,A5 + structural,no,0.772,0.767,0.777,0.987,0.498,63.797,5,-0.257,0.9
+Linear SVM,A6 + noisy_training,yes,0.727,0.741,0.713,0.987,0.693,28.029,2,-0.262,1.0
+NB-SVM,A0 word TF-IDF,start,0.619,0.636,0.601,0.974,0.729,1.121,1,-0.212,
+NB-SVM,A1 + masking,yes,0.633,0.644,0.621,0.987,0.983,1.121,1,-0.718,0.4
+NB-SVM,A2 + money_masking,no,0.632,0.637,0.628,0.98,0.493,65.027,5,-0.694,0.5
+NB-SVM,A3 + normaliser,no,0.631,0.636,0.625,0.987,0.983,1.121,1,-0.664,0.7
+NB-SVM,A4 + char_ngrams,yes,0.677,0.689,0.665,0.98,0.964,2.351,1,-1.06,2.1
+NB-SVM,A5 + structural,no,0.776,0.783,0.769,0.987,0.765,19.458,2,-1.186,2.2
+NB-SVM,A6 + noisy_training,yes,0.689,0.707,0.672,0.987,0.923,5.316,1,-1.461,2.6
